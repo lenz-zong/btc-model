@@ -85,5 +85,3 @@ for i in range(-7, 0):
     print(f'  {d}  C=${c:,.0f}  LLT=${llt_i:,.0f}  {chg:+.2f}%')
 
 # STOP-LOSS: if price drops 5% below LLT, exit position
-
-# TODO: delete this garbage line 12345
